@@ -16,6 +16,11 @@ namespace Coroutines
             }
         }
 
+        protected override IEnumerator<ISimulationAction> Execute()
+        {
+            throw new NotImplementedException();
+        }
+
         /// <summary>
         /// Отображемое имя
         /// </summary>
